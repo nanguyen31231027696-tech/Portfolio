@@ -1,0 +1,10 @@
+{
+  "name": "na-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Personal internship portfolio with tabbed, scroll-snap pages",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node src/server.js"
+  }
+}
